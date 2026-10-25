@@ -2,7 +2,7 @@
 
 **English** | [Dansk](README.DA.md)
 
-**v1.5.011**
+**v1.5.012**
 
 A lightweight dashboard for managing two, three or four Pi-hole v6 instances from one
 interface. The solution consists of a single self-contained `index.html` with
@@ -23,7 +23,7 @@ The dashboard includes:
 - Teleporter backup downloads from selected instances
 - Configurable start tab under Settings
 - Actions that can be applied to one or all active instances
-- Danish, English, Norwegian Bokmål and Nynorsk user interfaces
+- Danish, English, Norwegian Bokmål, Nynorsk and Finnish user interfaces
 
 The Pi-hole instances remain independent DNS servers. This project does not
 provide failover, a virtual IP address, a primary or secondary server, or
@@ -141,7 +141,7 @@ names in that browser. The server count and API paths cannot be changed under
 Settings. Changing the defaults in the file does not overwrite locally saved
 names.
 
-## Features in v1.5.011
+## Features in v1.5.012
 
 ### Overview
 
@@ -205,7 +205,7 @@ Dashboard is the default, and a direct link to a tab takes precedence.
 
 ## Languages
 
-The user interface is available in **English**, **Dansk**, **Norwegian Bokmål** and **Nynorsk**.
+The user interface is available in **English**, **Dansk**, **Norwegian Bokmål**, **Nynorsk** and **Finnish**.
 The language selector at the top of the dashboard changes the interface
 immediately, including dialog text, dynamic messages, tables and charts.
 Numbers, percentages, dates and times follow the selected language.
@@ -213,6 +213,9 @@ Numbers, percentages, dates and times follow the selected language.
 Roy-Magne Mo contributed the Norwegian Bokmål and Nynorsk translations,
 based on commit `8e90275`. His name appears beside the language selector
 when either Norwegian language is selected.
+
+Veli-Matti Posa contributed the Finnish translation. His name appears
+beside the language selector when Finnish is selected.
 
 The initial language is selected in this order:
 
@@ -222,7 +225,7 @@ The initial language is selected in this order:
    Regional variants such as `de-DE`, `de-AT`, `en-GB` and `da-DK` are supported.
 3. English if no supported language is found.
 
-Danish, English, Norwegian Bokmål and Nynorsk are built into `index.html`. The optional [language.js](language.js)
+Danish, English, Norwegian Bokmål, Nynorsk and Finnish are built into `index.html`. The optional [language.js](language.js)
 adds German and can register further contributed languages. Place it beside
 `index.html` to enable them. If the file is missing or cannot be loaded, the
 dashboard continues with the built-in languages. Unavailable languages are omitted
@@ -240,7 +243,7 @@ replace the built-in languages. New contributions should include every current k
 compatibility-only messages that can retain their English text.
 
 Use [language.template.js](language.template.js) as the template for a new language.
-The v1.5.011 template contains all 368 message keys and instructions for
+The v1.5.012 template contains all 368 message keys and instructions for
 translators. It can also be downloaded under Settings. Keep the keys and
 translate only the text values. `language.template.js` is not loaded automatically;
 add the completed language to `language.js`. Catalogs use
@@ -292,6 +295,7 @@ access control in front of it.
 - **v1.4.008:** Docker image and simplified installation
 - **v1.4.010:** Added Norwegian Bokmål and Nynorsk and prepared update checking for Docker installations. Query log time ranges are now limited to 1, 6 and 24 hours.
 - **v1.5.011:** Overview, groups and group memberships, CNAME records, Teleporter backups, a sequential Gravity queue, seen client cleanup and a configurable start tab. Expanded language template with English fallback for older language packs.
+- **v1.5.012:** Added Finnish, translated by Veli-Matti Posa.
 
 The dashboard supports two to four active instances. Additional instances
 require both the matching server count in `index.html` and a proxy route in nginx.
